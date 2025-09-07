@@ -1,0 +1,755 @@
+
+body{
+    margin: 0%;
+    padding: 0%;
+    background-color: #f5f5f5;
+}
+
+
+
+.nav1{
+    height: 120px;
+    width: 100%;
+    background-color: #F85606;
+    display: flex;
+    align-items: center;
+    position: fixed;
+     top: 0;
+     left: 0;
+     margin: 0;
+     z-index: 50;
+    
+
+}
+#logo{
+    height: 60px;
+    width: 100px;
+    background-image: url(daraz-logo.png);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    position: absolute;
+    left: 45px;
+    top: px;
+}
+input{
+    width: 626px;
+    height: 45px;
+    border: 1px #FFFFFF;
+    position: absolute;
+    left: 250px;
+    border-bottom-left-radius: 2px;
+    border-top-left-radius: 2px;
+}
+button{
+    width: 46px;
+    height: 47px;
+    border: 1px white;
+    background-color: #FFE1D2;
+    position: absolute;
+    left: 880px;
+    border-bottom-right-radius: 2px;
+    border-top-right-radius: 2px;
+}
+.fa-search{
+    color: #f0814a;
+    font-size: 20px;
+    
+
+}
+#nav-links{
+    position: absolute;
+    left: 47%;
+    top: 1px;
+    }
+a{
+    margin-right: 20px;
+    text-decoration: none;
+    color: #FFFFFF;
+    font-size: 12px;
+    font-family: Arial,sans-serif;
+}
+#shopingCart{
+    width: 70px;
+    height: 50px;
+     position: absolute;
+    left: 960px;
+    top: 35px; 
+    background-color: #F85606 ;
+    
+}
+.fa-cart-shopping{
+    font-size: 30px;
+    color: white;
+    position: absolute;
+    top: 17px;
+}
+.background-changimg-images{
+    width: auto;
+    height: 344px;
+    margin-left: 30px;
+}
+.scrolling-gallery{
+    display: flex;
+    width: 80%;
+    overflow-x: auto;
+    }
+    #banner-container-inner{
+    display: flex;
+}
+#try-daraz-app{
+width: 200px;
+height: 344px;
+background-color: #ffe7de;
+background: linear-gradient(#fff2ee,#ffe2f1);
+}
+#logo-container{
+width: 182;
+height: 58px;
+display: flex;
+align-items: center;
+}
+#logo-div{
+    width: 24px;
+    height: 42px;
+    background-image: url(logo.png);
+    background-size: cover;
+    background-position: center;
+    margin-left: 11px;
+    }
+    #try-daraz{
+        width: 130px;
+        height: 20px;
+        color: #6c1d00;
+        font-size: 14px;
+        margin-top: 5px;
+        margin-left: 13px;
+        font-family: Arial,sans-serif;
+    }
+    #download-app-now{
+        width: 182px;
+        height: 158px;
+        background-color: #fd6048;
+        clip-path: polygon(0 0, 80% 0, 90% 10%, 100% 10%, 100% 100%, 0% 100%);
+        margin-left: 8px;
+        border-radius: 4px;
+        overflow: hidden;
+        background: linear-gradient(#ff8212,#fc5696);
+    }
+    #rated-txt{
+        width: 60px;
+        height: 20px;
+        margin-left: 9px;
+        font-size: 10px;
+        font-family: Arial,sans-serif;
+        color: rgb(245, 242, 242);
+        margin-top: 7px;
+}
+.fa-star{
+    position: relative;
+    top: 1px;
+    ;
+}
+#Download-The-App{
+    width: 150px;
+    height: 30px;
+    font-size: 12px;
+    font-family: Arial, sans-serif;
+    margin-left: 25px;
+    color: #FFFFFF;
+}
+#icon-item{
+    width: 100%;
+    height: 50px;
+    
+}
+#free-shipping{
+    width: 100px;
+    height: 36px;
+    color: #ffffff;
+    position: relative;
+    left: 80px; 
+    font-size: 14px;
+    font-family: Arial, sans-serif; 
+
+
+}
+#exclusiv-vouchers{
+    width: 100px;
+    height: 36px;
+    color: #FFFFFF;
+    position: relative;
+    left: 80px; 
+    font-size: 14px;
+    font-family: Arial, sans-serif; 
+    margin-top: 10px;
+}
+#cimg{
+    width: 40px;
+    height: auto;
+    margin-top: 35px;
+    margin-left: 20px;
+}
+#card-img{
+    width: 40px;
+    height: auto;
+    margin-top: 5px;
+    margin-left: 20px;
+}
+#div-contant{
+    width: 182px;
+    height: 90px;
+    margin-left: 8px;
+    margin-top: 8px;
+    display: flex;
+}
+#qr-code{
+    width: auto;
+    height: 90px;
+    
+}
+#download-btn{
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    
+    }
+#app-store{
+    width: auto;
+    height: 24px;
+    display: inline-block;
+    color: black;
+    font-size: 9px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    position: relative;
+    top: 8px;
+    left: 10px;
+    
+    
+    
+    }
+#google-play{
+    width: auto;
+    height: 24px;
+    display: inline-block;
+    color: black;
+    font-size: 9px;
+    font-family: Arial, sans-serif; 
+    font-weight: bold;
+    position: relative;
+    top: 9px;
+    left: 2px;
+    
+    
+    }
+    #play-store-icon{
+        width: auto;
+        height: 15px;
+        
+    }
+    .fa-apple{
+    font-size: 20px;
+    
+    }
+    #googlePlay{
+        position: relative;
+        top: 5px;
+
+    }
+    .afterQR{
+        width: 88px;
+        height: 24px;
+        border-radius: 6px;
+
+        display: flex   ;
+        margin: 5px;
+        border: 1px solid black;
+    }
+    .afterQRicon{
+        position: relative;
+        right: 7px;
+        top: 2px;
+        left: 2px;
+    }
+    #donload-app{
+        font-size: 10px;
+        font-family: Arial, sans-serif;
+        color: #242424;
+        position: relative;
+        left: 6px;
+        top: 4px;
+    }
+p{
+    width: 1184px;
+    height: 38px;
+    position: relative;
+    left: 28px;
+    bottom: 10px;
+    font-size: 22px;
+    font-family: Arial,sans-serif;
+    
+
+}
+#content-header{
+    width: 1188px;
+    height: 60px;
+    background-color: #ffffff;
+    position: relative;
+    left: 28px;
+    bottom: 35px;
+    display: flex;
+}
+#sale-now{
+    width: 110px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#On-Sale-Now{
+    width: 94px;
+    height: 20px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    color: #f57224;
+}
+#shop-products{
+    width: 166px;
+    height: 35px;
+    position: absolute;
+    left: 85%;
+    top: 9px;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #f57224;
+    border: 1px solid #f57224;
+}
+#shop-all-products{
+    width: auto;
+    height: 18px;
+   font-size: 14px;
+   font-family: Arial, sans-serif;
+}
+#containerHolder{
+    width: 1188px;
+    height: 300px;
+    background-color: #f5f5f5;
+    position: relative;
+    left: 28px;
+    bottom: 33px;
+    display: flex;
+    justify-content: space-aroundf0ece9;
+    
+}
+.row1{
+    width: 1188px;
+    height: 188px;
+    background-color: #ffffff;
+    display: flex;
+    
+}
+.row1-card1{
+    width: 1188px;
+    height: 188px;
+    }
+ .row1-img1{
+    height: 188px;
+    width: 188px;
+    display: flex;
+    background-size: cover;
+ } 
+ .card-text-holder{
+    width: 100%;
+    height: 94px;
+    display: flex;
+ } 
+ .card-text{
+    width: 198px;
+    height: 94px;
+    /* padding: 3px; */
+    background-color: #FFFFFF;
+
+
+ } 
+ .card-text-decorate{
+     width: 172px;
+     height: 32px;
+     font-size: 14px;
+     font-family: Arial, sans-serif;
+     margin-left: -25px;
+     
+ }
+ .price-card{
+    width: 172px;
+    height: 22px;
+    position: absolute;
+    bottom: 45px;
+ }
+ .currency{
+    width: 22px;
+    height: 22px;
+    color: #f57224;
+    position: relative;
+    top: 2.25px;
+    font-size: 18px;font-family: Arial, sans-serif;
+    }
+.price{
+    width: 24px;
+    height: 22px;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+    color: #f57224;
+    position: relative;
+    top: 2.25px;
+}
+.card-origion-price{
+    width: 172px;
+    height: 12px;
+    position: relative;
+    top: 8px;
+    
+}
+.card-origion-price .currency{
+    width: 16px;
+    height: 12px;
+    color: #9e9e9e;
+    position: relative;
+    top: -3px;
+    font-size: 12px;
+    font-family: Arial, sans-serif;
+}
+.card-origion-price .price{
+     width: 20px;
+    height: 12px;
+    color: #9e9e9e;
+    position: relative;
+    top: -3px;
+    left: -3px;
+    font-size: 12px;
+    font-family: Arial, sans-serif;
+}
+.card-origion-price .item-discount{
+    width: 20px;
+    height: 12px;
+    color: #212121;
+    position: relative;
+    top: -3px;
+    font-size: 12px;
+    font-family: Arial, sans-serif;
+}
+.card{
+    width: 147px;
+    height: 147px;
+    /* border: 1px solid black; */
+    border-right: 0.1px solid  #dfdcdc;
+    border-bottom: 0.1px solid #dfdcdc;
+
+}
+.card-img{
+    width: 80px;
+    height: 80px;
+    /* border: 1px solid black; */
+    margin-top: 15px; 
+    margin-left: 33px; 
+    
+}
+.images{
+    width: 80px;
+    height: 80px;
+    }
+.card-tittle{
+    width: 123px;
+    height: 36px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    color: #212121;
+    margin-left: 15px;
+}
+.row2{
+    width: 95%;
+    height: auto;
+    /* border: 1px solid black;  */
+    display: flex;
+    margin-left: 28px;
+    justify-content: space-around;
+    background-color: #FFFFFF;
+}
+.row-container{
+    margin-top: -30px;
+}
+#load-more-button{
+    width: 10%;
+    height: 40px;
+    margin-right: 100px;
+}
+.loadMoreBtn{
+    width: 30%;
+    height: 20px;
+    border: 1px solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    color: #1a9cb8;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+.loadMoreBtnOuter{
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+.footer1{
+     width: 94%;
+     height: 320px;
+     margin-left: 28px;
+     display: flex;
+}
+.colum1{
+    width: 20%;
+    height: 100%;
+    margin: 15px;
+}
+.footer1tittle{
+    font-size: 16px; 
+    font-family: Arial, sans-serif;
+    color: #0f136d;
+    margin-top: 10px;
+}
+.footerLi{
+    font-size: 12px;
+    position: relative;
+    top: -25px;
+    list-style-type: none;
+    margin: 3px;
+    color: #0f136d;
+    font-family: Arial, sans-serif;
+}
+.colum2{
+    width: 40%;
+    height: 120px;
+    margin-left: 150px;
+    margin-top: 15px;
+
+}
+.footer1img1{
+    width: 42px;
+    height: 42px;
+    position: relative;
+    top: 15px;
+}
+.colum2tittle{
+    width: 25%;
+    height: 18px;
+    margin-left: 50px;
+    margin-top: -30px;
+    color: #f36f36;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+.colum2text{
+    width: 25%;
+    height: 18px;
+    margin-left: 50px;
+    color: #0f136d;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+
+    
+}
+.colum2div3{
+    width: 60%;
+    height: 95px; 
+    position: relative;
+    left: 190px;
+    bottom: 30px;
+}
+.footer2{
+    width: 100%;
+    height: 160px;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer2inner{
+    width: 100%;
+    height: 114px;
+    margin-left: 28px;
+  
+   
+    
+}
+.footer2heading1{
+     font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #183544;
+}
+.footer2heading2{
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #183544;
+    margin-left: 250px;
+}
+.footer2headinginner{
+    display: flex;
+    
+}
+.paymentcard1{
+    width: 25%;
+    height: 64px;
+    margin-top: 25px;
+}
+.paymentcardimmer{
+    display: flex;
+}
+.footer2imges{
+    width: 46px;
+    height: 28px;
+}
+.paymentcard2{
+    width: 73px;
+    height: 51px;
+    margin-left: 80px;
+    margin-top: 14px;
+}
+.footer3{
+    width: 100%;
+    height: 1047px;
+    color: #888888;
+    display: flex;
+}
+.footer1colum1{
+    width: 25%;
+    height: 1000px;
+    padding: 40px;
+}
+.colum1heahind1{
+    width: auto;
+    height: auto;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    color: #606060;
+}
+.colum1heahind2{
+     width: auto;
+    height: auto;
+    font-size: 12px;
+    font-family: Arial, sans-serif;
+    margin-top: 10px;
+    color: #888888;
+    margin-bottom: -8px;
+}
+.colum1heahind3{
+     width: auto;
+    height: auto;
+    font-size: 12px;
+    font-family: Arial, sans-serif;
+    margin-top: 10px;
+    color: #888888;
+    margin-bottom: 10px;
+
+}
+.footer4{
+    width: 100%;
+    height: 138px;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer4inner{
+    width: 100%;
+    height: 70px;
+    /* border: 1px solid black; */
+    margin-left: 28px;
+    
+}
+.footer4heading1{
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #2a2a2a;
+}
+.footer4heading1inner{
+    display: flex;
+}
+.footer4heading2{
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #2a2a2a;
+    margin-left: 500px;
+}
+.footer4countrydiv{
+    width: 45%;
+    height: 28px;
+    margin-top: 10px;
+     display: flex;
+}
+.footer4images{
+    width: 28px;
+    height: 28px;
+   
+   
+}
+.footer4countrytext{
+    width: 13%;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: #888888;
+    margin-left: 8px;
+  
+}
+main{
+    margin-top: 120px;
+}
+.footer4countrydivimages{
+    width: 28px;
+    height: 28px;
+     margin-left: 10px;
+}
+.footer4images{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.footer4icondiv{
+    width: 25%;
+    height: 28px;
+    margin-top: 10px;
+    display: flex;
+    margin-left: 60px;
+    }
+    .footer4countryandicondiv{
+        display: flex;
+    }
+    .footer4iconimg{
+        width: 28px;
+        height: 28px;
+         margin-left: 20px;
+    }
+    .footer4iconimges{
+        width: 28px;
+        height: 28px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        
+    }
+    .footer4heading3{
+        font-family: Arial, sans-serif;
+        font-size: 14px;
+        color: #606060;
+        margin-left: 180px;
+    }
